@@ -1,0 +1,257 @@
+﻿EmployeeID  EmployeeName                                       Department                                         City
+----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------------------
+101         Rahul                                              Sales                                              Hyderabad
+102         Priya                                              Marketing                                          Chennai
+103         Amit                                               Sales                                              Delhi
+104         Sneha                                              Finance                                            Bengaluru
+105         Ravi                                               Sales                                              Mumbai
+
+(5 rows affected)
+
+SaleID      EmployeeID  Product                                            Category                                           SalesAmount                             Quantity    SaleDate
+----------- ----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------- ----------- ----------
+1           101         Laptop                                             Electronics                                        55000.00                                1           2025-01-10
+2           103         Mouse                                              Electronics                                        1200.00                                 3           2025-01-15
+3           101         Keyboard                                           Electronics                                        2500.00                                 2           2025-02-05
+4           105         Office Chair                                       Furniture                                          7000.00                                 2           2025-02-20
+5           102         Printer                                            Electronics                                        12000.00                                1           2025-03-01
+6           105         Desk                                               Furniture                                          15000.00                                1           2025-03-10
+7           103         Monitor                                            Electronics                                        18000.00                                2           2025-04-05
+8           101         Table                                              Furniture                                          10000.00                                1           2025-04-18
+9           104         Calculator                                         Office Supplies                                    1500.00                                 5           2025-05-12
+10          102         Scanner                                            Electronics                                        8000.00                                 1           2025-05-25
+
+(10 rows affected)
+
+EmployeeID  EmployeeName                                       Department                                         City
+----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------------------
+101         Rahul                                              Sales                                              Hyderabad
+102         Priya                                              Marketing                                          Chennai
+103         Amit                                               Sales                                              Delhi
+104         Sneha                                              Finance                                            Bengaluru
+105         Ravi                                               Sales                                              Mumbai
+
+(5 rows affected)
+
+EmployeeName                                       Department
+-------------------------------------------------- --------------------------------------------------
+Rahul                                              Sales
+Priya                                              Marketing
+Amit                                               Sales
+Sneha                                              Finance
+Ravi                                               Sales
+
+(5 rows affected)
+
+EmployeeID  EmployeeName                                       Department                                         City
+----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------------------
+101         Rahul                                              Sales                                              Hyderabad
+103         Amit                                               Sales                                              Delhi
+105         Ravi                                               Sales                                              Mumbai
+
+(3 rows affected)
+
+Product                                            SalesAmount
+-------------------------------------------------- ---------------------------------------
+Laptop                                             55000.00
+Monitor                                            18000.00
+Desk                                               15000.00
+Printer                                            12000.00
+Table                                              10000.00
+Scanner                                            8000.00
+Office Chair                                       7000.00
+Keyboard                                           2500.00
+Calculator                                         1500.00
+Mouse                                              1200.00
+
+(10 rows affected)
+
+SaleID      EmployeeID  Product                                            Category                                           SalesAmount                             Quantity    SaleDate
+----------- ----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------- ----------- ----------
+1           101         Laptop                                             Electronics                                        55000.00                                1           2025-01-10
+7           103         Monitor                                            Electronics                                        18000.00                                2           2025-04-05
+6           105         Desk                                               Furniture                                          15000.00                                1           2025-03-10
+5           102         Printer                                            Electronics                                        12000.00                                1           2025-03-01
+8           101         Table                                              Furniture                                          10000.00                                1           2025-04-18
+10          102         Scanner                                            Electronics                                        8000.00                                 1           2025-05-25
+4           105         Office Chair                                       Furniture                                          7000.00                                 2           2025-02-20
+3           101         Keyboard                                           Electronics                                        2500.00                                 2           2025-02-05
+9           104         Calculator                                         Office Supplies                                    1500.00                                 5           2025-05-12
+2           103         Mouse                                              Electronics                                        1200.00                                 3           2025-01-15
+
+(10 rows affected)
+
+SaleID      EmployeeID  Product                                            Category                                           SalesAmount                             Quantity    SaleDate
+----------- ----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------- ----------- ----------
+1           101         Laptop                                             Electronics                                        55000.00                                1           2025-01-10
+5           102         Printer                                            Electronics                                        12000.00                                1           2025-03-01
+7           103         Monitor                                            Electronics                                        18000.00                                2           2025-04-05
+
+(3 rows affected)
+
+EmployeeID  EmployeeName                                       Department                                         City
+----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------------------
+101         Rahul                                              Sales                                              Hyderabad
+103         Amit                                               Sales                                              Delhi
+104         Sneha                                              Finance                                            Bengaluru
+105         Ravi                                               Sales                                              Mumbai
+
+(4 rows affected)
+
+EmployeeID  EmployeeName                                       Department                                         City
+----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------------------
+101         Rahul                                              Sales                                              Hyderabad
+102         Priya                                              Marketing                                          Chennai
+103         Amit                                               Sales                                              Delhi
+105         Ravi                                               Sales                                              Mumbai
+
+(4 rows affected)
+
+SaleID      EmployeeID  Product                                            Category                                           SalesAmount                             Quantity    SaleDate
+----------- ----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------- ----------- ----------
+4           105         Office Chair                                       Furniture                                          7000.00                                 2           2025-02-20
+5           102         Printer                                            Electronics                                        12000.00                                1           2025-03-01
+6           105         Desk                                               Furniture                                          15000.00                                1           2025-03-10
+7           103         Monitor                                            Electronics                                        18000.00                                2           2025-04-05
+8           101         Table                                              Furniture                                          10000.00                                1           2025-04-18
+10          102         Scanner                                            Electronics                                        8000.00                                 1           2025-05-25
+
+(6 rows affected)
+
+EmployeeID  EmployeeName                                       Department                                         City
+----------- -------------------------------------------------- -------------------------------------------------- --------------------------------------------------
+101         Rahul                                              Sales                                              Hyderabad
+105         Ravi                                               Sales                                              Mumbai
+
+(2 rows affected)
+
+TotalSales
+-----------
+10
+
+(1 row affected)
+
+TotalRevenue
+---------------------------------------
+130200.00
+
+(1 row affected)
+
+AverageSales
+---------------------------------------
+13020.000000
+
+(1 row affected)
+
+LowestSale
+---------------------------------------
+1200.00
+
+(1 row affected)
+
+HighestSale
+---------------------------------------
+55000.00
+
+(1 row affected)
+
+Category                                           TotalSales
+-------------------------------------------------- ---------------------------------------
+Electronics                                        96700.00
+Furniture                                          32000.00
+Office Supplies                                    1500.00
+
+(3 rows affected)
+
+Category                                           TotalSales
+-------------------------------------------------- ---------------------------------------
+Electronics                                        96700.00
+Furniture                                          32000.00
+
+(2 rows affected)
+
+EmployeeName                                       Product                                            SalesAmount
+-------------------------------------------------- -------------------------------------------------- ---------------------------------------
+Rahul                                              Laptop                                             55000.00
+Amit                                               Mouse                                              1200.00
+Rahul                                              Keyboard                                           2500.00
+Ravi                                               Office Chair                                       7000.00
+Priya                                              Printer                                            12000.00
+Ravi                                               Desk                                               15000.00
+Amit                                               Monitor                                            18000.00
+Rahul                                              Table                                              10000.00
+Sneha                                              Calculator                                         1500.00
+Priya                                              Scanner                                            8000.00
+
+(10 rows affected)
+
+EmployeeName                                       Product
+-------------------------------------------------- --------------------------------------------------
+Rahul                                              Laptop
+Rahul                                              Keyboard
+Rahul                                              Table
+Priya                                              Printer
+Priya                                              Scanner
+Amit                                               Mouse
+Amit                                               Monitor
+Sneha                                              Calculator
+Ravi                                               Office Chair
+Ravi                                               Desk
+
+(10 rows affected)
+
+EmployeeName                                       Product
+-------------------------------------------------- --------------------------------------------------
+Rahul                                              Laptop
+Amit                                               Mouse
+Rahul                                              Keyboard
+Ravi                                               Office Chair
+Priya                                              Printer
+Ravi                                               Desk
+Amit                                               Monitor
+Rahul                                              Table
+Sneha                                              Calculator
+Priya                                              Scanner
+
+(10 rows affected)
+
+Product                                            SalesAmount
+-------------------------------------------------- ---------------------------------------
+Laptop                                             55000.00
+Desk                                               15000.00
+Monitor                                            18000.00
+
+(3 rows affected)
+
+Name                                               Revenue
+-------------------------------------------------- ---------------------------------------
+Rahul                                              55000.00
+Amit                                               1200.00
+Rahul                                              2500.00
+Ravi                                               7000.00
+Priya                                              12000.00
+Ravi                                               15000.00
+Amit                                               18000.00
+Rahul                                              10000.00
+Sneha                                              1500.00
+Priya                                              8000.00
+
+(10 rows affected)
+
+Product                                            SalesAmount                             SalesCategory
+-------------------------------------------------- --------------------------------------- -------------
+Laptop                                             55000.00                                High
+Mouse                                              1200.00                                 Low
+Keyboard                                           2500.00                                 Low
+Office Chair                                       7000.00                                 Low
+Printer                                            12000.00                                Medium
+Desk                                               15000.00                                Medium
+Monitor                                            18000.00                                Medium
+Table                                              10000.00                                Medium
+Calculator                                         1500.00                                 Low
+Scanner                                            8000.00                                 Low
+
+(10 rows affected)
+
+
+Completion time: 2026-07-14T18:05:51.5181108+05:30
